@@ -1,0 +1,96 @@
+<!-- 
+  -->
+
+  <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>FAQ Accordion</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        details {
+            background-color: #f9f9f9;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            margin-bottom: 10px;
+            padding: 10px 15px;
+        }
+
+        summary {
+            font-weight: bold;
+            cursor: pointer;
+            position: relative;
+            padding-right: 25px;
+        }
+
+        summary::after {
+            content: '▼';
+            position: absolute;
+            right: 0;
+            transition: transform 0.3s ease;
+        }
+
+        details[open] summary::after {
+            transform: rotate(180deg);
+        }
+
+        details p {
+            margin-top: 10px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Frequently Asked Questions</h1>
+
+    <details>
+        <summary>1. What is HTML?</summary>
+        <p>HTML stands for HyperText Markup Language.<br>
+        It is the standard language used to create and design documents on the World Wide Web. 
+        HTML structures web content and allows the inclusion of text, images, links, and other elements..</p>
+    </details>
+
+    <details>
+        <summary> What is the <form> tag used for in HTML?</summary>
+        <p>The <form> tag is used to create an HTML form for user input. 
+            It can contain various form elements like text fields, checkboxes, radio buttons, and submit buttons.</p>
+    </details>
+
+    <details>
+        <summary>What is the purpose of the <meta> tag?</summary>
+        <p>The <meta> tag provides metadata about the HTML document, such as character set, author, description, and keywords. It's placed within the <head> section.</p>
+    </details>
+
+    <details>
+        <summary>How do you create an email link in HTML?</summary>
+        <p>To create a link that opens the user's default email client with a new message, use the mailto: scheme:
+          <a href="mailto:example@example.com">Send Email</a>.</p>
+    </details>
+
+    <details>
+        <summary>How do you create a dropdown list in HTML?</summary>
+        <p>A dropdown list is created using the <select> tag, with each option defined by an <option> tag:<br>
+           <label for="fruits">Choose a fruit:</label>
+             <select id="fruits" name="fruits">
+              <option value="apple">Apple</option>
+              <option value="banana">Banana</option>
+              <option value="cherry">Cherry</option>
+              </select>.</p>
+    </details>
+</body>
+
+</html>
